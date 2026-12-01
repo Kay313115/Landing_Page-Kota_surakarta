@@ -100,4 +100,37 @@ main aside .sosial-media li a:hover { color: #FFD700; }
   padding: 8px 10px;
   border-radius: 8px;
 }
+  /* TOMBOL DARK MODE */
+#btn-dark {
+  border: none; background: #E8EEF7; width: 40px; height: 40px;
+  border-radius: 50%; cursor: pointer; font-size: 18px; flex-shrink: 0;
+}
+
+/* ANIMASI SCROLL - AWALNYA SEMBUNYI, PAS DI-SCROLL MUNCUL */
+.card, .berita {
+  opacity: 0; transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+.card.muncul, .berita.muncul {
+  opacity: 1; transform: translateY(0);
+}
+
+/* DARK MODE */
+body.dark { background: #0F172A !important; }
+body.dark header.navbar-container { background: #0F172A !important; }
+body.dark header.navbar-container .nav-list li a { color: white !important; }
+body.dark .section h2, body.dark .card h3, body.dark .berita h3 { color: #E2E8F0 !important; }
+body.dark .card, body.dark .berita { background: #1E293B !important; border-color: #334155 !important; }
+body.dark .card p, body.dark .berita p, body.dark .subtitle { color: #CBD5E1 !important; }
+body.dark .card .english { background: #0F172A !important; color: #94A3B8 !important; }
+body.dark #btn-dark { background: #1E293B; }
+
+/* BAHASA INGGRIS */
+.english {
+  font-size: 0.9rem !important; color: #6B7A90 !important;
+  font-style: italic; line-height: 1.6 !important;
+  margin-top: 8px !important; border-left: 3px solid #E8EEF7;
+  padding-left: 10px;
+}
+.card .english { background: #F8FAFF; padding: 8px 10px; border-radius: 8px; }
                                                                                                                                                                }
