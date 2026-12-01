@@ -11,20 +11,21 @@ body {
   scroll-behavior: smooth;
 }
 header.navbar-container {
-  width: 100%; max-width: 1200px; padding-block: 1rem; margin-inline: auto;
-  display: flex; justify-content: space-around; align-items: center; z-index: 9999;
-  position: sticky; top: 0; background: #F8FAFF;
+  width: 100%; max-width: 1200px; padding-block: 1rem; padding-inline: 2rem; margin-inline: auto;
+  display: flex; justify-content: space-between; align-items: center; z-index: 9999;
+  position: sticky; top: 0; background: #F8FAFF; gap: 1rem; flex-wrap: wrap;
 }
 header.navbar-container .logo img { width: 150px; }
-header.navbar-container .nav-list ul { padding-left: 0; display: flex; justify-content: center; gap: 2rem 1rem; }
+header.navbar-container .nav-list ul { padding-left: 0; margin: 0; display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; }
 header.navbar-container .nav-list li { list-style-type: none; }
 header.navbar-container .nav-list li a {
-  padding: 0.5rem 1.5rem; border-radius: 999px; text-decoration: none;
-  font-size: 1.05rem; font-weight: 500; color: black; transition: all 0.2s ease-in-out;
+  padding: 0.5rem 0.9rem; border-radius: 999px; text-decoration: none;
+  font-size: 0.95rem; font-weight: 500; color: black; transition: all 0.2s ease-in-out;
+  white-space: nowrap; display: block;
 }
 header.navbar-container .nav-list li:hover a { background-color: #425c77; color: white; }
 
-main { flex: 1; width: 100%; max-width: 1200px; margin-inline: auto; padding: 2rem 4rem; display: flex; flex-direction: column; }
+main { flex: 1; width: 100%; max-width: 1200px; margin-inline: auto; padding: 2rem 4rem; padding-right: 5rem; display: flex; flex-direction: column; }
 main .content{ flex: 1; display: flex; align-items: center; min-height: 75vh; }
 main .content .content-description{ flex: 1 1; }
 main .content .content-description .title { margin-block: 1rem; font-size: 3.5rem; }
@@ -38,24 +39,19 @@ main .content .content-description button:hover { border: 3px solid #0A2A66; bac
 main .content .content-image { flex: 1; display: flex; }
 main .content .content-image img { width: 300px; min-width: 250px; margin: auto; }
 
-/* SECTION BARU */
 .section { padding: 4rem 0; text-align: center; }
 .section h2 { font-size: 2.2rem; color: #0A2A66; margin-bottom: 0.5rem; }
 .section .subtitle { color: #666; margin-bottom: 2rem; }
-.bg-putih { background: white; border-radius: 20px; padding: 3rem 1rem; }
 .card-container { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
 .card { background: white; padding: 1.8rem 1.4rem; border-radius: 16px; width: 300px; text-align: left; box-shadow: 0 8px 25px rgba(10,42,102,0.08); transition: 0.3s; border: 1px solid #EEF2F7; }
 .card:hover { transform: translateY(-8px); }
-.card-icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
 .card h3 { margin: 0 0 0.5rem; color: #0A2A66; }
 .card p { color: #555; line-height: 1.6; font-size: 0.95rem; }
-.tag { display: inline-block; margin-top: 0.8rem; background: #E8EEF7; color: #0A2A66; padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; }
 .berita-container { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
 .berita { background: white; padding: 1.5rem; border-radius: 14px; width: 350px; text-align: left; border-left: 5px solid #0A2A66; box-shadow: 0 5px 15px rgba(0,0,0,0.06); }
 .berita .date { font-size: 0.85rem; color: #0A2A66; font-weight: 700; }
 .berita h3 { margin: 0.5rem 0; }
 .berita p { color: #555; line-height: 1.6; }
-.berita a { color: #0A2A66; font-weight: 700; text-decoration: none; }
 .kontak-section { background: #0A2A66; color: white; border-radius: 20px; padding: 3rem 2rem; }
 .kontak-section h2 { color: white; }
 .kontak-section .subtitle { color: #cbd5e1; }
@@ -66,7 +62,7 @@ main .content .content-image img { width: 300px; min-width: 250px; margin: auto;
 .form-kontak button { background: white; color: #0A2A66; padding: 0.8rem; border: none; border-radius: 999px; font-weight: 700; cursor: pointer; }
 footer { text-align: center; padding: 1.2rem; background: #071A3D; color: #aaa; font-size: 0.9rem; }
 
-main aside{ position: fixed; inset-block: 0; inset-inline-end: 0; }
+main aside{ position: fixed; inset-block: 0; inset-inline-end: 0; z-index: 9998; }
 main aside .sosial-media{ height: 100%; display: flex; }
 main aside .sosial-media ul {
   padding: 1.5rem 1rem; border-top-left-radius: 12px; border-bottom-left-radius: 12px; margin: auto;
@@ -76,16 +72,7 @@ main aside .sosial-media li { list-style-type: none; }
 main aside .sosial-media li a { text-decoration: none; font-size: 1.5rem; color: white; transition: all 0.1s ease-in-out; }
 main aside .sosial-media li a:hover { color: #FFD700; }
 
-@media screen and (max-width: 768px) {
-  header.navbar-container { flex-direction: column; }
-  header.navbar-container .nav-list ul { flex-wrap: wrap; column-gap: 0.5rem; }
-  main { padding: 1rem; }
-  main .content { flex-direction: column; gap: 2rem; min-height: auto; }
-  main .content .content-description .title { font-size: 3rem; }
-  main .content .content-description p { font-size: 1rem; }
-  main .content .content-image { order: -1; }
-  main aside { display: none; }
-  /* BAHASA INGGRIS - BIAR BEDA DARI INDO */
+/* BAHASA INGGRIS - INI DI LUAR MEDIA, BIAR JALAN DI SEMUA UKURAN */
 .english {
   font-size: 0.9rem !important;
   color: #6B7A90 !important;
@@ -100,16 +87,17 @@ main aside .sosial-media li a:hover { color: #FFD700; }
   padding: 8px 10px;
   border-radius: 8px;
 }
-  /* TOMBOL DARK MODE */
+
+/* TOMBOL DARK MODE */
 #btn-dark {
-  border: none; background: #E8EEF7; width: 40px; height: 40px;
-  border-radius: 50%; cursor: pointer; font-size: 18px; flex-shrink: 0;
+  border: none; background: #E8EEF7; width: 38px; height: 38px;
+  border-radius: 50%; cursor: pointer; font-size: 17px; flex-shrink: 0;
 }
 
-/* ANIMASI SCROLL - AWALNYA SEMBUNYI, PAS DI-SCROLL MUNCUL */
+/* ANIMASI SCROLL */
 .card, .berita {
   opacity: 0; transform: translateY(30px);
-  transition: all 0.6s ease;
+  transition: opacity 0.6s ease, transform 0.6s ease;
 }
 .card.muncul, .berita.muncul {
   opacity: 1; transform: translateY(0);
@@ -119,18 +107,22 @@ main aside .sosial-media li a:hover { color: #FFD700; }
 body.dark { background: #0F172A !important; }
 body.dark header.navbar-container { background: #0F172A !important; }
 body.dark header.navbar-container .nav-list li a { color: white !important; }
+body.dark main .content .content-description p { color: #E2E8F0 !important; }
 body.dark .section h2, body.dark .card h3, body.dark .berita h3 { color: #E2E8F0 !important; }
 body.dark .card, body.dark .berita { background: #1E293B !important; border-color: #334155 !important; }
 body.dark .card p, body.dark .berita p, body.dark .subtitle { color: #CBD5E1 !important; }
 body.dark .card .english { background: #0F172A !important; color: #94A3B8 !important; }
 body.dark #btn-dark { background: #1E293B; }
 
-/* BAHASA INGGRIS */
-.english {
-  font-size: 0.9rem !important; color: #6B7A90 !important;
-  font-style: italic; line-height: 1.6 !important;
-  margin-top: 8px !important; border-left: 3px solid #E8EEF7;
-  padding-left: 10px;
+@media screen and (max-width: 768px) {
+  header.navbar-container { flex-direction: row; justify-content: space-between; }
+  header.navbar-container .logo img { width: 110px; }
+  header.navbar-container .nav-list { order: 3; width: 100%; }
+  header.navbar-container .nav-list ul { justify-content: center; }
+  main { padding: 1rem; padding-right: 1rem; }
+  main .content { flex-direction: column; gap: 2rem; min-height: auto; }
+  main .content .content-description .title { font-size: 3rem; }
+  main .content .content-description p { font-size: 1rem; }
+  main .content .content-image { order: -1; }
+  main aside { display: none; }
 }
-.card .english { background: #F8FAFF; padding: 8px 10px; border-radius: 8px; }
-                                                                                                                                                               }
